@@ -14,5 +14,5 @@ window.CONFIG_FIREBASE = {
    A chave chega nesse e-mail: cole entre as aspas abaixo. Ela também não é senha.
    Plano grátis: 250 respostas por mês. */
 window.CONFIG_EMAIL = {
-  web3formsKey: ""
+  web3formsKey: "d64d63f8-b9f6-4ded-a9ea-1fe139bc6316"
 };
